@@ -6,3 +6,8 @@ desktop.ini
 .vscode/*
 !.vscode/extensions.json
 .idea/
+.env
+.env.*
+code.txt
+CODE.TXT
+AGENT.md
