@@ -4,6 +4,7 @@ Personal portfolio homepage for **[@IamSRC12](https://github.com/IamSRC12)** —
 
 - **Live Site:** [https://iamsrc12.github.io/](https://iamsrc12.github.io/)
 - **Hosting:** Static single-page HTML (`index.html`) deployed automatically from `main` via **GitHub Pages**
+- **Machine-Readable Catalog:** [`data/projects.json`](data/projects.json)
 
 ## Featured Projects
 
@@ -15,6 +16,15 @@ Personal portfolio homepage for **[@IamSRC12](https://github.com/IamSRC12)** —
 - **[FireTV-PDF-Viewer](https://github.com/IamSRC12/FireTV-PDF-Viewer)** — Native Kotlin PDF viewer tuned for Fire TV Stick hardware (`v1.2.0`)
 
 Additional tools listed on the page: [GrabTube](https://github.com/IamSRC12/GrabTube), [FireTV-CleanHome](https://github.com/IamSRC12/FireTV-CleanHome), [Quick-Convert-Pro](https://github.com/IamSRC12/Quick-Convert-Pro), [Background-File-Organizer (Sortify)](https://github.com/IamSRC12/Background-File-Organizer), and [Gemini-Multi-Queue](https://github.com/IamSRC12/Gemini-Multi-Queue).
+
+## Weekly Saturday Auto-Sync
+
+[`.github/workflows/sync-portfolio.yml`](.github/workflows/sync-portfolio.yml) runs every **Saturday at 12:00 UTC (5:30 PM IST)** and on manual `workflow_dispatch`. It executes [`scripts/sync_portfolio.mjs`](scripts/sync_portfolio.mjs) (zero dependencies, Node.js native `fetch`) to query **public, non-archived, non-fork** repositories under `@IamSRC12` only, then updates `data/projects.json` and the `AUTO-SYNC` block in `index.html`. Commits are skipped automatically when no real changes exist.
+
+```bash
+# Test locally without modifying files
+node scripts/sync_portfolio.mjs --dry-run
+```
 
 ## License
 

@@ -1,0 +1,601 @@
+{
+  "schema_version": 1,
+  "owner": "IamSRC12",
+  "schedule": "Every Saturday · 12:00 UTC (17:30 IST)",
+  "synced_at": "2026-12-30",
+  "content_hash": "910c5a82e99f681b",
+  "project_count": 11,
+  "total_downloads": 62,
+  "projects": [
+    {
+      "name": "railpipe",
+      "title": "RailPipe",
+      "url": "https://github.com/IamSRC12/railpipe",
+      "homepage": "https://iamsrc12.github.io/",
+      "description": "Zero-cloud multi-path local file transfer (Direct Wi-Fi/LAN + USB ADB) for Android & Windows",
+      "summary": "Zero-cloud multi-path local file transfer bonding Direct Wi-Fi/LAN and USB ADB with bounded-RAM streaming",
+      "stack": "Rust · Kotlin · Tauri",
+      "language": "Kotlin",
+      "topics": [
+        "adb",
+        "android",
+        "file-transfer",
+        "kotlin",
+        "lan",
+        "local-first",
+        "rust",
+        "windows"
+      ],
+      "stars": 0,
+      "default_branch": "main",
+      "pushed_at": "2026-12-30T20:21:09Z",
+      "pushed_date": "2026-12-30",
+      "release_count": 2,
+      "total_downloads": 9,
+      "latest_release": {
+        "tag_name": "v0.2.0",
+        "name": "RailPipe v0.2.0",
+        "published_at": "2026-12-29T12:08:21Z",
+        "published_date": "2026-12-29",
+        "html_url": "https://github.com/IamSRC12/railpipe/releases/tag/v0.2.0",
+        "assets": [
+          {
+            "name": "RailPipe-0.2.0-android.apk",
+            "label": "APK",
+            "ext": ".apk",
+            "size_bytes": 16493592,
+            "download_count": 2,
+            "url": "https://github.com/IamSRC12/railpipe/releases/download/v0.2.0/RailPipe-0.2.0-android.apk"
+          },
+          {
+            "name": "RailPipe-Setup-0.2.0-x64.exe",
+            "label": "Setup .exe",
+            "ext": ".exe",
+            "size_bytes": 4830094,
+            "download_count": 1,
+            "url": "https://github.com/IamSRC12/railpipe/releases/download/v0.2.0/RailPipe-Setup-0.2.0-x64.exe"
+          },
+          {
+            "name": "railpipe-desktop.exe",
+            "label": "Portable .exe",
+            "ext": ".exe",
+            "size_bytes": 11333120,
+            "download_count": 1,
+            "url": "https://github.com/IamSRC12/railpipe/releases/download/v0.2.0/railpipe-desktop.exe"
+          }
+        ]
+      },
+      "ci": {
+        "name": "CI",
+        "status": "completed",
+        "conclusion": "failure",
+        "updated_at": "2026-12-30T09:50:11Z",
+        "html_url": "https://github.com/IamSRC12/railpipe/actions/runs/52724109244"
+      }
+    },
+    {
+      "name": "omnivault-tv",
+      "title": "OmniVault TV",
+      "url": "https://github.com/IamSRC12/omnivault-tv",
+      "homepage": "https://iamsrc12.github.io/",
+      "description": "Offline-first 10-foot file manager (AnExplorer & X-plore alternative), media player, encrypted vault & LAN transfer suite for Fire TV and Android TV.",
+      "summary": "Offline-first file manager (AnExplorer & X-plore alternative), media player, vault & LAN transfer suite for Fire TV and Android TV",
+      "stack": "TypeScript · Android",
+      "language": "TypeScript",
+      "topics": [
+        "android-tv",
+        "file-manager",
+        "fire-tv",
+        "media-player",
+        "offline-first",
+        "react",
+        "typescript",
+        "vite"
+      ],
+      "stars": 0,
+      "default_branch": "main",
+      "pushed_at": "2026-12-30T20:20:21Z",
+      "pushed_date": "2026-12-30",
+      "release_count": 4,
+      "total_downloads": 7,
+      "latest_release": {
+        "tag_name": "v7.6",
+        "name": "OmniVault v7.6",
+        "published_at": "2026-12-28T08:32:27Z",
+        "published_date": "2026-12-28",
+        "html_url": "https://github.com/IamSRC12/omnivault-tv/releases/tag/v7.6",
+        "assets": [
+          {
+            "name": "OmniVault.apk",
+            "label": "APK",
+            "ext": ".apk",
+            "size_bytes": 1831035,
+            "download_count": 3,
+            "url": "https://github.com/IamSRC12/omnivault-tv/releases/download/v7.6/OmniVault.apk"
+          }
+        ]
+      },
+      "ci": {
+        "name": "CI",
+        "status": "completed",
+        "conclusion": "success",
+        "updated_at": "2026-12-30T20:21:07Z",
+        "html_url": "https://github.com/IamSRC12/omnivault-tv/actions/runs/52832388414"
+      }
+    },
+    {
+      "name": "AetherPlay",
+      "title": "AetherPlay",
+      "url": "https://github.com/IamSRC12/AetherPlay",
+      "homepage": "https://iamsrc12.github.io/",
+      "description": "Ultra-lightweight native Windows 11 VLC alternative — video & audio player (Tauri v2 + Rust + Svelte 5 + libmpv D3D11VA)",
+      "summary": "Lightweight native Windows 11 VLC alternative — video & audio player powered by libmpv (D3D11VA)",
+      "stack": "Tauri · Rust · Svelte",
+      "language": "Svelte",
+      "topics": [
+        "mpv",
+        "rust",
+        "svelte",
+        "tauri",
+        "video-player",
+        "windows"
+      ],
+      "stars": 0,
+      "default_branch": "main",
+      "pushed_at": "2026-12-29T12:42:17Z",
+      "pushed_date": "2026-12-29",
+      "release_count": 2,
+      "total_downloads": 7,
+      "latest_release": {
+        "tag_name": "v1.1.0",
+        "name": "AetherPlay v1.1.0 (Windows 11 x64)",
+        "published_at": "2026-12-27T10:16:35Z",
+        "published_date": "2026-12-27",
+        "html_url": "https://github.com/IamSRC12/AetherPlay/releases/tag/v1.1.0",
+        "assets": [
+          {
+            "name": "AetherPlay-Setup-1.1.0.exe",
+            "label": "Setup .exe",
+            "ext": ".exe",
+            "size_bytes": 39605257,
+            "download_count": 1,
+            "url": "https://github.com/IamSRC12/AetherPlay/releases/download/v1.1.0/AetherPlay-Setup-1.1.0.exe"
+          }
+        ]
+      },
+      "ci": {
+        "name": "CI",
+        "status": "completed",
+        "conclusion": "success",
+        "updated_at": "2026-12-29T12:44:15Z",
+        "html_url": "https://github.com/IamSRC12/AetherPlay/actions/runs/52522956741"
+      }
+    },
+    {
+      "name": "clipboard-for-windows",
+      "title": "Clipboard for Windows",
+      "url": "https://github.com/IamSRC12/clipboard-for-windows",
+      "homepage": "https://iamsrc12.github.io/",
+      "description": "Native Windows 11/10 clipboard manager with translucent Mica UI, Rust + Tauri v2, SQLite WAL + FTS5, unlimited pins, and Win+V override.",
+      "summary": "Native Windows 11/10 clipboard manager with Acrylic UI, FTS5 search, unlimited pins & Win+V override",
+      "stack": "Tauri · Rust · SQLite",
+      "language": "Rust",
+      "topics": [
+        "clipboard-manager",
+        "fts5",
+        "mica",
+        "react",
+        "rust",
+        "sqlite",
+        "tauri",
+        "tauri-v2",
+        "typescript",
+        "windows"
+      ],
+      "stars": 0,
+      "default_branch": "main",
+      "pushed_at": "2026-12-29T12:46:48Z",
+      "pushed_date": "2026-12-29",
+      "release_count": 5,
+      "total_downloads": 23,
+      "latest_release": {
+        "tag_name": "v0.5.2",
+        "name": "Clipboard for Windows v0.5.2",
+        "published_at": "2026-12-29T12:03:02Z",
+        "published_date": "2026-12-29",
+        "html_url": "https://github.com/IamSRC12/clipboard-for-windows/releases/tag/v0.5.2",
+        "assets": [
+          {
+            "name": "ClipboardForWindows-Setup-v0.5.2.exe",
+            "label": "Setup .exe",
+            "ext": ".exe",
+            "size_bytes": 4750523,
+            "download_count": 1,
+            "url": "https://github.com/IamSRC12/clipboard-for-windows/releases/download/v0.5.2/ClipboardForWindows-Setup-v0.5.2.exe"
+          },
+          {
+            "name": "clipboard-for-windows.exe",
+            "label": "Portable .exe",
+            "ext": ".exe",
+            "size_bytes": 11746304,
+            "download_count": 1,
+            "url": "https://github.com/IamSRC12/clipboard-for-windows/releases/download/v0.5.2/clipboard-for-windows.exe"
+          },
+          {
+            "name": "Clipboard-for-Windows-v0.5.2-win-x64-portable.zip",
+            "label": "Portable .zip",
+            "ext": ".zip",
+            "size_bytes": 4223474,
+            "download_count": 1,
+            "url": "https://github.com/IamSRC12/clipboard-for-windows/releases/download/v0.5.2/Clipboard-for-Windows-v0.5.2-win-x64-portable.zip"
+          }
+        ]
+      },
+      "ci": {
+        "name": "CI",
+        "status": "completed",
+        "conclusion": "success",
+        "updated_at": "2026-12-29T12:50:24Z",
+        "html_url": "https://github.com/IamSRC12/clipboard-for-windows/actions/runs/52523712134"
+      }
+    },
+    {
+      "name": "omnibox",
+      "title": "OmniBox",
+      "url": "https://github.com/IamSRC12/omnibox",
+      "homepage": "https://iamsrc12.github.io/",
+      "description": "100% offline cross-platform desktop toolkit & media downloader (Electron, React, TypeScript, Sharp, FFmpeg, pdf-lib).",
+      "summary": "Offline desktop toolkit and media downloader with FFmpeg, Sharp, pdf-lib & yt-dlp",
+      "stack": "Electron · TypeScript",
+      "language": "TypeScript",
+      "topics": [
+        "desktop-app",
+        "electron",
+        "ffmpeg",
+        "offline-first",
+        "pdf",
+        "react",
+        "sharp",
+        "typescript",
+        "yt-dlp"
+      ],
+      "stars": 0,
+      "default_branch": "main",
+      "pushed_at": "2026-12-30T09:43:27Z",
+      "pushed_date": "2026-12-30",
+      "release_count": 1,
+      "total_downloads": 2,
+      "latest_release": {
+        "tag_name": "v1.4.0",
+        "name": "OmniBox v1.4.0 (Windows x64)",
+        "published_at": "2026-12-27T10:31:46Z",
+        "published_date": "2026-12-27",
+        "html_url": "https://github.com/IamSRC12/omnibox/releases/tag/v1.4.0",
+        "assets": [
+          {
+            "name": "OmniBox.Setup.1.4.0.exe",
+            "label": "Setup .exe",
+            "ext": ".exe",
+            "size_bytes": 117257494,
+            "download_count": 1,
+            "url": "https://github.com/IamSRC12/omnibox/releases/download/v1.4.0/OmniBox.Setup.1.4.0.exe"
+          },
+          {
+            "name": "OmniBox.1.4.0.exe",
+            "label": "Portable .exe",
+            "ext": ".exe",
+            "size_bytes": 117091919,
+            "download_count": 1,
+            "url": "https://github.com/IamSRC12/omnibox/releases/download/v1.4.0/OmniBox.1.4.0.exe"
+          }
+        ]
+      },
+      "ci": {
+        "name": "CI",
+        "status": "completed",
+        "conclusion": "success",
+        "updated_at": "2026-12-30T09:44:28Z",
+        "html_url": "https://github.com/IamSRC12/omnibox/actions/runs/52723728720"
+      }
+    },
+    {
+      "name": "FireTV-PDF-Viewer",
+      "title": "FireTV-PDF-Viewer",
+      "url": "https://github.com/IamSRC12/FireTV-PDF-Viewer",
+      "homepage": "https://iamsrc12.github.io/",
+      "description": "Lightweight native Kotlin PDF viewer built for Fire TV / Android TV (framework PdfRenderer, LRU cache, instant page turns).",
+      "summary": "Native Fire TV PDF reader using platform PdfRenderer with page prefetch & resume",
+      "stack": "Kotlin · Android TV",
+      "language": "Kotlin",
+      "topics": [
+        "android-tv",
+        "fire-tv",
+        "kotlin",
+        "pdf-viewer",
+        "pdfrenderer"
+      ],
+      "stars": 0,
+      "default_branch": "main",
+      "pushed_at": "2026-12-29T12:43:08Z",
+      "pushed_date": "2026-12-29",
+      "release_count": 1,
+      "total_downloads": 3,
+      "latest_release": {
+        "tag_name": "v1.2.0",
+        "name": "v1.2.0",
+        "published_at": "2026-12-26T02:44:39Z",
+        "published_date": "2026-12-26",
+        "html_url": "https://github.com/IamSRC12/FireTV-PDF-Viewer/releases/tag/v1.2.0",
+        "assets": [
+          {
+            "name": "PdfViewer.apk",
+            "label": "APK",
+            "ext": ".apk",
+            "size_bytes": 970275,
+            "download_count": 3,
+            "url": "https://github.com/IamSRC12/FireTV-PDF-Viewer/releases/download/v1.2.0/PdfViewer.apk"
+          }
+        ]
+      },
+      "ci": {
+        "name": "CI",
+        "status": "completed",
+        "conclusion": "success",
+        "updated_at": "2026-12-29T12:44:31Z",
+        "html_url": "https://github.com/IamSRC12/FireTV-PDF-Viewer/actions/runs/52523095350"
+      }
+    },
+    {
+      "name": "GrabTube",
+      "title": "GrabTube",
+      "url": "https://github.com/IamSRC12/GrabTube",
+      "homepage": null,
+      "description": "Fast video & audio downloader (FastAPI + yt-dlp backend, React 18 + TypeScript UI, Docker & desktop packaging).",
+      "summary": "Multi-platform video & audio downloader with yt-dlp backend and Windows installer",
+      "stack": "Python · FastAPI · React",
+      "language": "Python",
+      "topics": [
+        "downloader",
+        "fastapi",
+        "python",
+        "react",
+        "typescript",
+        "yt-dlp"
+      ],
+      "stars": 0,
+      "default_branch": "main",
+      "pushed_at": "2026-12-29T11:35:11Z",
+      "pushed_date": "2026-12-29",
+      "release_count": 2,
+      "total_downloads": 1,
+      "latest_release": {
+        "tag_name": "v1.0.1",
+        "name": "GrabTube v1.0.1 (Windows x64)",
+        "published_at": "2026-12-27T10:28:49Z",
+        "published_date": "2026-12-27",
+        "html_url": "https://github.com/IamSRC12/GrabTube/releases/tag/v1.0.1",
+        "assets": [
+          {
+            "name": "GrabTube-Setup-1.0.1.exe",
+            "label": "Setup .exe",
+            "ext": ".exe",
+            "size_bytes": 36331091,
+            "download_count": 1,
+            "url": "https://github.com/IamSRC12/GrabTube/releases/download/v1.0.1/GrabTube-Setup-1.0.1.exe"
+          }
+        ]
+      },
+      "ci": {
+        "name": "CI",
+        "status": "completed",
+        "conclusion": "success",
+        "updated_at": "2026-12-29T11:35:23Z",
+        "html_url": "https://github.com/IamSRC12/GrabTube/actions/runs/52511995304"
+      }
+    },
+    {
+      "name": "FireTV-CleanHome",
+      "title": "FireTV-CleanHome",
+      "url": "https://github.com/IamSRC12/FireTV-CleanHome",
+      "homepage": null,
+      "description": "Modified version of Gathin23/cleanyourtv with custom Fire TV top bar, Bluetooth/Wi-Fi quick popups, and UI polish.",
+      "summary": "Customized Fire TV launcher mod with quick Wi-Fi, Bluetooth & settings popups",
+      "stack": "Java · Android TV",
+      "language": "Java",
+      "topics": [
+        "android-tv",
+        "cleanyourtv",
+        "fire-tv",
+        "java",
+        "launcher"
+      ],
+      "stars": 0,
+      "default_branch": "main",
+      "pushed_at": "2026-12-30T09:41:37Z",
+      "pushed_date": "2026-12-30",
+      "release_count": 1,
+      "total_downloads": 1,
+      "latest_release": {
+        "tag_name": "v4.0-mod",
+        "name": "v4.0-mod",
+        "published_at": "2026-12-26T02:45:53Z",
+        "published_date": "2026-12-26",
+        "html_url": "https://github.com/IamSRC12/FireTV-CleanHome/releases/tag/v4.0-mod",
+        "assets": [
+          {
+            "name": "FireTV-CleanHome-v4-debugSigned.apk",
+            "label": "APK",
+            "ext": ".apk",
+            "size_bytes": 1402590,
+            "download_count": 1,
+            "url": "https://github.com/IamSRC12/FireTV-CleanHome/releases/download/v4.0-mod/FireTV-CleanHome-v4-debugSigned.apk"
+          }
+        ]
+      },
+      "ci": {
+        "name": "CI",
+        "status": "completed",
+        "conclusion": "success",
+        "updated_at": "2026-12-30T09:42:41Z",
+        "html_url": "https://github.com/IamSRC12/FireTV-CleanHome/actions/runs/52723431543"
+      }
+    },
+    {
+      "name": "Quick-Convert-Pro",
+      "title": "Quick-Convert-Pro",
+      "url": "https://github.com/IamSRC12/Quick-Convert-Pro",
+      "homepage": null,
+      "description": "Batch file converter for video, audio, image and data formats (Electron, Node.js, FFmpeg).",
+      "summary": "Batch desktop converter for video, audio, image, and data formats",
+      "stack": "Electron · FFmpeg",
+      "language": "JavaScript",
+      "topics": [
+        "batch",
+        "converter",
+        "electron",
+        "ffmpeg",
+        "javascript",
+        "media",
+        "nodejs"
+      ],
+      "stars": 1,
+      "default_branch": "main",
+      "pushed_at": "2026-12-29T11:37:00Z",
+      "pushed_date": "2026-12-29",
+      "release_count": 1,
+      "total_downloads": 3,
+      "latest_release": {
+        "tag_name": "v2.0.0",
+        "name": "Quick Convert Pro v2.0.0",
+        "published_at": "2026-10-18T17:23:08Z",
+        "published_date": "2026-10-18",
+        "html_url": "https://github.com/IamSRC12/Quick-Convert-Pro/releases/tag/v2.0.0",
+        "assets": [
+          {
+            "name": "Quick.Convert.Pro.Setup.2.0.0.exe",
+            "label": "Setup .exe",
+            "ext": ".exe",
+            "size_bytes": 157004536,
+            "download_count": 2,
+            "url": "https://github.com/IamSRC12/Quick-Convert-Pro/releases/download/v2.0.0/Quick.Convert.Pro.Setup.2.0.0.exe"
+          },
+          {
+            "name": "Quick.Convert.Pro.2.0.0.exe",
+            "label": "Portable .exe",
+            "ext": ".exe",
+            "size_bytes": 156788637,
+            "download_count": 1,
+            "url": "https://github.com/IamSRC12/Quick-Convert-Pro/releases/download/v2.0.0/Quick.Convert.Pro.2.0.0.exe"
+          }
+        ]
+      },
+      "ci": {
+        "name": "CI",
+        "status": "completed",
+        "conclusion": "success",
+        "updated_at": "2026-12-29T11:37:28Z",
+        "html_url": "https://github.com/IamSRC12/Quick-Convert-Pro/actions/runs/52512288169"
+      }
+    },
+    {
+      "name": "Background-File-Organizer",
+      "title": "Background-File-Organizer",
+      "url": "https://github.com/IamSRC12/Background-File-Organizer",
+      "homepage": null,
+      "description": "Silent background watcher that automatically categorizes and moves downloads and desktop files by extension.",
+      "summary": "Silent desktop watcher that sorts Downloads and Desktop files with undo support",
+      "stack": "Electron · Node.js",
+      "language": "JavaScript",
+      "topics": [
+        "automation",
+        "file-management",
+        "nodejs"
+      ],
+      "stars": 0,
+      "default_branch": "main",
+      "pushed_at": "2026-12-29T11:59:33Z",
+      "pushed_date": "2026-12-29",
+      "release_count": 1,
+      "total_downloads": 2,
+      "latest_release": {
+        "tag_name": "v1.0.0",
+        "name": "Background File Organizer (Sortify) v1.0.0",
+        "published_at": "2026-10-18T17:22:36Z",
+        "published_date": "2026-10-18",
+        "html_url": "https://github.com/IamSRC12/Background-File-Organizer/releases/tag/v1.0.0",
+        "assets": [
+          {
+            "name": "Sortify.Setup.1.0.0.exe",
+            "label": "Setup .exe",
+            "ext": ".exe",
+            "size_bytes": 78550796,
+            "download_count": 1,
+            "url": "https://github.com/IamSRC12/Background-File-Organizer/releases/download/v1.0.0/Sortify.Setup.1.0.0.exe"
+          },
+          {
+            "name": "Sortify.1.0.0.exe",
+            "label": "Portable .exe",
+            "ext": ".exe",
+            "size_bytes": 78398787,
+            "download_count": 1,
+            "url": "https://github.com/IamSRC12/Background-File-Organizer/releases/download/v1.0.0/Sortify.1.0.0.exe"
+          }
+        ]
+      },
+      "ci": {
+        "name": "CI",
+        "status": "completed",
+        "conclusion": "success",
+        "updated_at": "2026-12-29T11:59:47Z",
+        "html_url": "https://github.com/IamSRC12/Background-File-Organizer/actions/runs/52515837709"
+      }
+    },
+    {
+      "name": "Gemini-Multi-Queue",
+      "title": "Gemini-Multi-Queue",
+      "url": "https://github.com/IamSRC12/Gemini-Multi-Queue",
+      "homepage": null,
+      "description": "Chrome/Chromium MV3 extension to run multiple CSV/prompt queues in Gemini conversations with configurable delays.",
+      "summary": "Browser extension for running sequential CSV and prompt queues in Gemini tabs",
+      "stack": "JavaScript · MV3",
+      "language": "JavaScript",
+      "topics": [
+        "automation",
+        "chrome-extension",
+        "gemini",
+        "javascript",
+        "manifest-v3"
+      ],
+      "stars": 0,
+      "default_branch": "main",
+      "pushed_at": "2026-12-29T11:59:23Z",
+      "pushed_date": "2026-12-29",
+      "release_count": 1,
+      "total_downloads": 4,
+      "latest_release": {
+        "tag_name": "v1.0.0",
+        "name": "Gemini Multi-Queue v1.0.0",
+        "published_at": "2026-12-27T09:44:20Z",
+        "published_date": "2026-12-27",
+        "html_url": "https://github.com/IamSRC12/Gemini-Multi-Queue/releases/tag/v1.0.0",
+        "assets": [
+          {
+            "name": "Gemini-Multi-Queue-v1.0.0.zip",
+            "label": "ZIP",
+            "ext": ".zip",
+            "size_bytes": 38999,
+            "download_count": 4,
+            "url": "https://github.com/IamSRC12/Gemini-Multi-Queue/releases/download/v1.0.0/Gemini-Multi-Queue-v1.0.0.zip"
+          }
+        ]
+      },
+      "ci": {
+        "name": "CI",
+        "status": "completed",
+        "conclusion": "success",
+        "updated_at": "2026-12-29T11:59:37Z",
+        "html_url": "https://github.com/IamSRC12/Gemini-Multi-Queue/actions/runs/52515813158"
+      }
+    }
+  ]
+}
